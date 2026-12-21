@@ -1,0 +1,45 @@
+
+> fernfenster@1.0.0 test
+> npm run check && node --test tests/server.test.mjs && node tests/browser.mjs
+
+
+> fernfenster@1.0.0 check
+> node build.mjs --check && node --check server.mjs && node --check src/app.js
+
+✔ Einmalig, undurchsichtige Rollen, abgelaufen, geschlossen (1.328833ms)
+✔ HTTP begrenzt Zugriff und speichert keine Antworten im Cache (103.837ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 211.609417
+Lokaler coturn, nur Relay über Loopback
+chromium-a HeadlessChrome/160.0.8195.19
+chromium-b HeadlessChrome/160.0.8195.19
+webkit-c Version/27.2
+OK chromium Einzeldatei, Diagnose, Tastatur, Netzwerkformular, Gateway-Hinweis, Hell/Dunkel und Breiten
+OK webkit Einzeldatei, Diagnose, Tastatur, Netzwerkformular, Gateway-Hinweis, Hell/Dunkel und Breiten
+axe []
+OK Link, QR dekodiert, dritter Browser, Ablehnung, falscher und verbrauchter Code
+OK Abbruch beim Prüfzeichenabgleich
+axe []
+OK Exklusive Notiz, Bearbeiten, Auswahl, Navigation, Widerruf, neue Freigabe und Rückgabe
+OK Ablehnung, Annahme, Download und Bytevergleich 1048697 Byte
+OK Bewegtes Livebild, Markierungen, Zeiger per Tastatur, Größenwechsel, Vollbild, Zoom und Löschen
+OK Mikrofonverweigerung auf beiden Seiten, bereits erteilte Teilfreigabe verworfen
+OK Sprache abgelehnt, danach beidseitige Zustimmung, synthetische Tonspuren
+OK Simulierte Ablehnung und browserseitiger Stopp einschließlich aktiver Sprache und Notiz
+OK Späte Medienzusage nach Abbruch verworfen
+OK Manueller Austausch file:// mit falscher Antwort, echter Verbindung und Chat
+OK Erneute Freigabe und simulierter Mikrofonentzug
+OK HTTPS lokal mit Testzertifikat, Gateway-Link geprüft ohne Aufruf
+OK Lokaler Komfortstart mit automatischem Relay, Livebild und Abbruch durch Neuladen
+Starte Chromium → WebKit
+OK Exklusive Notiz, Bearbeiten, Auswahl, Navigation, Widerruf, neue Freigabe und Rückgabe
+OK Ablehnung, Annahme, Download und Bytevergleich 1048697 Byte
+OK Bewegtes Livebild, Markierungen, Zeiger per Tastatur, Größenwechsel, Vollbild, Zoom und Löschen
+OK Chromium → WebKit mit echter Verbindung und Stopp
+OK Keine unerwarteten Seitenfehler oder HTTP-Ziele

@@ -1,0 +1,23 @@
+{
+  "name": "fernfenster",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "start": "node server.mjs",
+    "lokal": "node lokal.mjs",
+    "build": "node build.mjs",
+    "check": "node build.mjs --check && node --check server.mjs && node --check src/app.js",
+    "test": "npm run check && node --test tests/server.test.mjs && node tests/browser.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/manrope": "5.3.2",
+    "lucide-static": "1.94.0",
+    "playwright": "1.66.1",
+    "qrcode-generator": "2.0.4",
+    "jsqr": "1.4.0",
+    "pngjs": "7.0.0",
+    "axe-core": "4.14.1"
+  }
+}

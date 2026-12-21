@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="de" data-broker="off" data-local="off" data-gateway="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src '__HASH__'; style-src 'unsafe-inline'; font-src data:; media-src blob: 'self'; img-src data: blob:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Fernfenster · Betreute Fernhilfe</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%236140dc'/%3E%3Cpath d='M9 10h22v18H9zM9 16h22' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<style>__STYLE__</style>
+</head>
+<body>
+<header><div class="bar wrap">
+<div class="brand"><span class="logo">@panels-top-left</span>Fernfenster</div>
+<nav aria-label="Werkzeuge" id="nav">
+<button id="diagnose" class="quiet" aria-label="Browser prüfen">@activity<span>Browser prüfen</span></button>
+<button id="guide" class="quiet" aria-label="Anleitung">@book-open<span>Anleitung</span></button>
+<button id="theme" class="quiet" aria-label="Darstellung wechseln"><i id="light">@sun</i><i id="dark">@moon</i></button>
+</nav>
+<div id="sessionNav" class="row" hidden><span id="state" role="status"></span><button class="stop" id="stop">@square Stopp</button></div>
+</div></header>
+<main>
+<section id="home" class="wrap">
+<div class="intro"><h1 id="title" tabindex="-1">Fernhilfe im Browser</h1>
+<p>Eine Verbindung für zwei. Du entscheidest, was du teilst.</p></div>
+<div class="roles">
+<article class="card role receive">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 320 144" width="320" height="144">
+<defs>
+<linearGradient id="lilac" x2="0.85" y2="1"><stop stop-color="#aa97ff"/><stop offset="1" stop-color="#5430c1"/></linearGradient>
+<linearGradient id="glass" x2="0.5" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#eae6ff"/></linearGradient>
+</defs>
+<ellipse cx="157" cy="128" rx="86" ry="6" fill="#6245bb" opacity=".12"/>
+<path d="M140 96h33l6 27h-45z" fill="#9d8bd8"/><rect x="122" y="121" width="69" height="7" rx="3.5" fill="#8973ce"/>
+<rect x="78" y="15" width="158" height="96" rx="12" fill="#4a3294"/>
+<rect x="78" y="12" width="158" height="96" rx="12" fill="url(#glass)" stroke="#b09be6"/>
+<rect x="85" y="19" width="144" height="81" rx="7" fill="url(#lilac)"/>
+<path d="M85 70Q121 36 160 68T229 55V93q0 7-7 7H92q-7 0-7-7Z" fill="#d0bcff" opacity=".52"/>
+<path d="M85 88q48-34 83-6T229 72v21q0 7-7 7H92q-7 0-7-7Z" fill="#7150e6"/>
+<g transform="rotate(-8 106 54)"><rect x="54" y="31" width="96" height="63" rx="9" fill="#392286" opacity=".24"/><rect x="54" y="27" width="96" height="63" rx="9" fill="#fff" stroke="#cec3ff"/>
+<circle cx="65" cy="36" r="2.6" fill="#fc8888"/><circle cx="73" cy="36" r="2.6" fill="#ffbf52"/><circle cx="81" cy="36" r="2.6" fill="#34bf9b"/>
+<path d="M55 44h94" stroke="#e5deff"/><path d="M102 78V56m-9 9 9-9 9 9" stroke="#6946dc" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="225" cy="92" r="24" fill="#fff"/><circle cx="225" cy="92" r="20" fill="#6340dd"/><path d="m216 92 6 6 12-13" stroke="white" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M254 28q0 10 10 10-10 0-10 10 0-10-10-10 10 0 10-10M54 94q0 8 8 8-8 0-8 8 0-8-8-8 8 0 8-8" fill="#9874f6"/>
+</svg>
+</div>
+<h2>Hilfe erhalten</h2>
+<p>Lade jemanden ein. Deinen Tab, ein Fenster oder den Bildschirm wählst du erst danach aus.</p>
+<button id="create" class="primary">@link <span id="createText">Einladung erstellen</span>@arrow-right</button>
+</article>
+<article class="card role give">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 320 144" width="320" height="144">
+<defs><linearGradient id="mint" x1="0" x2=".8" y2="1"><stop stop-color="#7eedd8"/><stop offset="1" stop-color="#159889"/></linearGradient></defs>
+<ellipse cx="159" cy="128" rx="86" ry="6" fill="#006657" opacity=".12"/>
+<g transform="rotate(-6 143 66)"><rect x="68" y="23" width="153" height="93" rx="14" fill="#178b80"/><rect x="68" y="19" width="153" height="93" rx="14" fill="url(#mint)"/></g>
+<rect x="91" y="31" width="145" height="88" rx="12" fill="#3c887f" opacity=".4"/>
+<rect x="91" y="27" width="145" height="88" rx="12" fill="#fff" stroke="#81cabb"/>
+<circle cx="105" cy="39" r="3" fill="#fe8884"/><circle cx="115" cy="39" r="3" fill="#ffc554"/><circle cx="125" cy="39" r="3" fill="#44c7a6"/><path d="M92 49h143" stroke="#d4eaea"/>
+<rect x="105" y="61" width="37" height="40" rx="6" fill="#bbf3e8"/>
+<path d="M155 66h46m-46 12h26m-26 12h15" stroke="#b1dcd5" stroke-width="6" stroke-linecap="round"/>
+<path d="m186 73 58 22-23 7 15 18-12 9-15-19-9 18z" stroke="white" stroke-width="5" fill="#136f64" stroke-linejoin="round"/>
+<path d="M181 65l-6-9m14 7 2-9m-17 17-9-3" stroke="#189480" stroke-width="3" stroke-linecap="round"/>
+<path d="M257 33q0 10 10 10-10 0-10 10 0-10-10-10 10 0 10-10M53 73q0 8 8 8-8 0-8 8 0-8-8-8 8 0 8-8" fill="#34b29b"/>
+</svg>
+</div>
+<h2>Hilfe geben</h2>
+<p id="joinHint">Tritt mit einer Einladung bei. Zeige auf dem Bild, wo es weitergeht, oder erkläre es im Chat.</p>
+<button id="join" class="mint">@key-round <span id="joinText">Code eingeben</span>@arrow-right</button>
+</article>
+</div>
+<div class="row info">@shield-check <span>Kein Konto · Keine Aufzeichnung durch Fernfenster · Jederzeit stoppbar</span></div>
+<div class="foot">
+<button id="method" class="quiet">@cable <span id="mode"></span> @chevron-down</button>
+<button id="network" class="quiet">@sliders-horizontal <span id="networkText">Netzwerk</span></button>
+<button id="gateway" class="quiet">@monitor-cog Eigener Desktop</button>
+</div>
+<p class="small center" id="modeInfo"></p>
+</section>
+<section class="card flow wrap" id="flow" hidden>
+<span class="tag" id="who"></span>
+<h1 tabindex="-1" id="step"></h1><p id="detail"></p>
+<div id="invite" hidden>
+<div class="inviteBox"><canvas width="246" height="246" id="qr" aria-label="QR-Code zum Einladungslink"></canvas>
+<div><div class="small">Einmalcode</div><strong id="pin"></strong><button id="copyPin">@copy Code kopieren</button></div></div>
+<label>Einladungslink<input id="url" readonly></label><button id="copyUrl">@link Link kopieren</button>
+<p id="localOnly" class="small" hidden>Diese Adresse funktioniert nur auf diesem Gerät. Für zwei Geräte brauchst du einen gemeinsamen HTTPS-Dienst oder den manuellen Austausch.</p>
+</div>
+<form id="enter" hidden><label id="codeBox">Einmalcode<input id="code" maxlength="14" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX XXXXX"></label>
+<button class="primary" id="ring">Anklopfen @arrow-right</button></form>
+<div id="knock" class="row" hidden><button class="primary" id="allow">Verbindung erlauben</button><button data-stop>Ablehnen</button></div>
+<div id="manual" hidden>
+<div id="outBox" hidden><label><span id="outLabel"></span><textarea rows="3" id="out" readonly spellcheck="false"></textarea></label><button id="copyOut">@copy Kopieren</button></div>
+<form id="inBox"><label><span id="inLabel"></span><textarea rows="4" maxlength="100000" id="incoming" autocomplete="off" spellcheck="false"></textarea></label><button class="primary" id="apply">Übernehmen</button></form>
+</div>
+<div id="verify" hidden><strong id="sas"></strong>
+<label class="row"><input type="checkbox" id="match">Wir haben alle Zeichen verglichen. Sie stimmen überein.</label>
+<div class="row"><button id="accept" class="primary" disabled>@check Sitzung annehmen</button><button data-stop>Ablehnen</button></div></div>
+<p id="timer" class="small"></p>
+</section>
+<section id="room" class="wrap" hidden>
+<div class="sessionHead row"><h1 id="roleTitle" tabindex="-1"></h1><button id="share" class="primary">@screen-share Bildschirm teilen</button><span id="casting" class="tag" hidden></span><button id="voice">@mic Sprache anfragen</button><button id="listen" hidden>Ton abspielen</button></div>
+<p id="stopInfo" class="small">Stopp schließt die ganze Sitzung, auch beim Beenden der Bildschirm- oder Sprachfreigabe.</p><div id="call" class="row notice" hidden><span id="callText"></span><button id="talk" class="primary">Mikrofon zulassen</button><button id="decline">Ablehnen</button></div>
+<audio id="sound" autoplay></audio>
+<div class="workspace">
+<div class="left">
+<div id="stage" class="card">
+<div class="row controls">
+<strong id="viewState">Vorschau</strong>
+<button id="minus" aria-label="Verkleinern">@minus</button><button id="zoom" title="Zoom zurücksetzen">100 %</button><button id="plus" aria-label="Vergrößern">@plus</button>
+<button id="full" aria-label="Vollbild">@maximize</button><button class="stop" id="fullStop" data-stop>@square Stopp</button>
+</div>
+<div id="viewport" tabindex="0" aria-label="Bild mit Markierungen">
+<div id="waiting">@monitor <strong>Noch kein Bild</strong><span id="waitText"></span><button id="restart" hidden>Wiedergabe starten</button></div>
+<div id="picture" hidden><video id="video" playsinline muted autoplay></video><canvas id="marks" aria-label="Hilfezeiger und Markierungen"></canvas></div>
+</div>
+<div class="row controls" id="tools">
+<button id="point" aria-pressed="true">@mouse-pointer-2 Zeigen</button><button id="draw" aria-pressed="false">@pencil Markieren</button>
+<button id="clear">@trash-2 Löschen</button><button id="pan" aria-pressed="false" hidden>@hand Verschieben</button>
+</div></div>
+<p class="small" id="overlayInfo">Zeiger und Markierungen sind nur auf diesem Bild in Fernfenster sichtbar. Andere Apps und der Rechner bleiben unberührt.</p>
+<article class="card pad" id="document">
+<div class="row"><h2>@file-text Notiz</h2><button id="grant">Bedienung freigeben</button><button id="revoke" class="stop" hidden>Widerrufen</button><button id="giveBack" hidden>Zurückgeben</button></div>
+<p class="small" id="docInfo"></p>
+<div id="docArea"><textarea id="doc" rows="6" aria-label="Notiz" maxlength="8000" spellcheck="false" autocomplete="off" placeholder="Hier schreiben …"></textarea>
+<div class="row"><button id="up">Anfang</button><button id="down">Ende</button><span id="selection" class="small"></span></div></div>
+</article></div>
+<aside>
+<article class="card pad"><h2>@message-circle Chat</h2>
+<div id="history" role="log" aria-label="Nachrichten" tabindex="0"></div>
+<form class="row" id="chat"><input id="message" aria-label="Nachricht" placeholder="Nachricht" maxlength="2000" autocomplete="off" spellcheck="false" required><button class="primary" aria-label="Senden">@send</button></form>
+</article>
+<article class="card pad"><h2>@paperclip Datei</h2>
+<p class="small">Einzeln bis 16 MiB. Öffne nur bekannte, erwartete Dateien.</p>
+<input type="file" id="file" aria-label="Datei auswählen" hidden><div class="row"><button id="pick">@folder-open Datei auswählen</button><span id="picked" class="small"></span></div>
+<div class="row"><button id="offerFile" disabled>Datei anbieten</button><button id="cancelFile" hidden>Abbrechen</button></div>
+<p id="sendStatus" role="status"></p>
+<div id="receiveFile" hidden><strong id="filename"></strong><p id="receiveStatus" role="status"></p><div class="row"><button id="take" class="primary">Annehmen</button><button id="reject">Ablehnen</button><a id="save" hidden>Speichern</a><button id="discard" hidden>Verwerfen</button></div></div>
+</article>
+<p id="connection" class="small"></p>
+</aside></div>
+</section>
+<div id="feedback" role="alert" hidden></div>
+</main>
+<dialog id="modal" aria-labelledby="modalTitle">
+<div class="row"><h2 id="modalTitle"></h2><button id="close" aria-label="Schließen" class="quiet">@x</button></div>
+<section id="diagnostics" hidden><p>Lokale Funktionsprüfung ohne Berechtigungsanfrage. Netzwerk und Gerätezugriff werden dabei nicht getestet.</p><div id="checks"></div></section>
+<section id="instructions" hidden>
+<ol><li>Verabredet euch über einen bekannten, unabhängigen Kontaktweg. Gib Unbekannten keinen Zugriff.</li>
+<li>Wähle „Hilfe erhalten“ und sende die Einladung privat. Die andere Person wählt „Hilfe geben“. Erlaube nur eine erwartete Anfrage.</li>
+<li>Vergleicht die Prüfzeichen zum Beispiel am Telefon. Bei Abweichungen sofort stoppen. Beide nehmen einzeln an.</li>
+<li>Wähle im Browser möglichst nur ein Fenster. Schließe vertrauliche Inhalte. Gegenüber sind Aufnahmen technisch möglich.</li>
+<li>Die helfende Person kann zeigen und markieren. Nur die Notiz lässt sich separat zur Bedienung übergeben. Stopp beendet beide Seiten. Auch das Beenden der Bildschirmfreigabe beendet die Sitzung.</li></ol>
+<p>WebRTC verschlüsselt die Übertragung. Beim Verbinden können Netzadressen sichtbar werden. Ein Server vermittelt nur den Aufbau. Chats und Medien werden hier nicht gespeichert. Kopien in der Zwischenablage, Downloads und Browserrechte verwaltest du selbst.</p>
+<details><summary>Technik, Quellen und Lizenzen</summary><p>WebRTC, Screen Capture und Media Capture (W3C), ICE (RFC 8445) und WebRTC Security Architecture (RFC 8827). Eigene Illustrationen, Manrope, Lucide und QR Code Generator.</p><pre>__NOTICES__</pre></details>
+</section>
+<section id="methods" hidden>
+<p id="brokerInfo"></p>
+<button class="primary" id="automatic">Einladungslink und Code</button>
+<p>Manuell sendet ihr Angebot und Antwort über einen eigenen sicheren Kanal. Diese Texte enthalten Netzadressen und kurzlebige Verbindungsdaten. Veröffentliche sie nie.</p>
+<button id="manualMode">Manueller Austausch</button>
+</section>
+<form id="settings" hidden autocomplete="off">
+<p>Leer lassen für einen direkten Versuch ohne Vermittlungsserver für das Netzwerk. Bei getrennten Netzen kann STUN helfen, bei Firewalls oft erst TURN. Nur eigene oder ausdrücklich freigegebene Dienste verwenden.</p>
+<label>STUN-Adresse<input id="stun" placeholder="stun:host.example:3478" spellcheck="false"></label>
+<label>TURN-Adresse<input id="turn" placeholder="turns:host.example:5349" spellcheck="false"></label>
+<label>TURN-Benutzer<input id="user" autocomplete="off" spellcheck="false"></label>
+<label>TURN-Passwort<input id="password" type="password" autocomplete="off"></label>
+<label class="row"><input type="checkbox" id="relay">Nur über TURN verbinden</label>
+<p class="small">Die Dienste sehen Netzwerkdaten. Zugangsdaten bleiben in der App nur bis zum Sitzungsende im Speicher. Vermeide die Speicherung im Passwortmanager.</p>
+<p role="alert" id="settingsError"></p>
+<div class="row"><button class="primary">Übernehmen</button><button type="button" id="resetNetwork">Leeren</button></div>
+</form>
+<section id="desktop" hidden><p>Fernfenster steuert ausschließlich die gemeinsame Notiz. Ein bereits eingerichtetes Apache-Guacamole-Gateway ermöglicht einen getrennten Desktopzugang mit eigener Anmeldung und eigenen Rechten.</p>
+<p id="gatewayInfo"></p><a id="openGateway" target="_blank" rel="noopener noreferrer" hidden>Guacamole separat öffnen @external-link</a></section>
+</dialog>
+<script>__SCRIPT__</script>
+</body></html>
